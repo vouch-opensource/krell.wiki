@@ -8,6 +8,6 @@ There are some things for the standard Node.js target that we do not need, so Kr
 
 When using optimizations higher than `:advanced`, `:output-to` is simply the concatenated potentially optimized single output file.
 
-The first build of any Krell project will generate `index.js`. The contents of `index.js` never change. This file simply defines a root component that can load your real application root in both development and production settings.
+The first build of any Krell project will generate `index.js`. The contents of `index.js` never change. This file just defines a root component that can load your real application root in both development and production settings.
 
 The last file of interest is `rt.js` which will be emitted into your `:output-dir`. `require` is not available in Metro bundled source and this file is generated to work around this issue and enhance REPL development sessions. This file simply requires all `node_modules` libraries referred to in your ClojureScript files so that they can be required in the usual way at the REPL.
