@@ -1,2 +1,2 @@
 * [[Reagent Tutorial]]
-* [[Tips & Troubleshooting]]
+* [[Tips and Troubleshooting]]
