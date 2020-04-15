@@ -54,8 +54,8 @@ pod install
 
 ### Android
 
-For REPL-driven development you must edit your `AndroidManifest.xml`, add
-the following permissions:
+For REPL-driven development you must edit your
+`android/app/src/main/AndroidManifest.xml`, add the following permissions:
 
 ```
 <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
@@ -69,13 +69,14 @@ Create `src/awesome_project/core.cljs` with following contents:
 
 ```clojure
 (ns awesome-project.core
-  (:require [reagent.react-native :as rn]))
+  (:require [reagent.core :as r]
+            [reagent.react-native :as rn]))
 
 (defn ^:export -main [& args]
-  [rn/view {:styles {:flex 1 :align-items "center" :justify-content "center"}}
-    [rn/text {:styles {:font-size 50}} "Hello Krell!"]])
+  (r/as-element
+    [rn/view {:style {:flex 1 :align-items "center" :justify-content "center"}}
+     [rn/text {:style {:font-size 50}} "Hello Krell!"]]))
 ```
-
 
 ## Developing with Krell
 
@@ -99,7 +100,21 @@ You should see a prompt saying that Krell is searching for suitable device.
 
 ## Using the REPL
 
-Build the React Native app for the simulator or device. For iOS there's nothing
+Build the React Native app for the simulator or device. There are many ways
+to do this but if you'd like to copy and paste the command for iOS is:
+
+```
+npx react-native run-ios
+``` 
+
+For Android:
+
+```
+npm reactnative run-android
+```
+
+
+For iOS there's nothing
 else additional to do. For Android you need to setup port forwarding once the
 simulator has launched:
 
@@ -117,8 +132,8 @@ at the REPL!
 ## Hot Reloading
 
 Try changing some of the styles on the main component. You should see these
-changes reflected in the simulator. Try making some changes to intentionally
-trigger ClojureScript compiler warnings:
+changes reflected in the simulator or device. Try making some changes to 
+intentionally trigger ClojureScript compiler warnings:
 
 ```clojure
 (defn foo []
@@ -132,3 +147,7 @@ Or to cause an exception:
 ```
 
 You should see a warning in the running React application.
+
+That's it! If you run into a problem or are interested in an enhancment please
+file a GitHub issue. If you'd like to discuss the project in realtime then jump
+on the [#cljs-dev Clojurians Slack channel](http://clojurians.net)
