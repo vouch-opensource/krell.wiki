@@ -8,8 +8,8 @@ frequency.
 
 Krell does not provide a facade over the React Native CLI. This
 separation not only simplifies the implementation but ensures that 
-React Native upgrades requires no additional instructions beyond the official
-ones.  
+React Native upgrades require no additional instructions beyond the official
+documentation.
 
 Once you've verified that your React Native development environment works
 in either iOS or Android you can continue with this tutorial.
@@ -30,7 +30,7 @@ following contents:
 {:deps {io.vouch/krell {:git/url "https://github.com/vouch-opensource/krell.git"
                         :sha "070c4653f055f3e693b8bacc8cf3c5cdb6ed7bda"}
         io.vouch/reagent-react-native {:git/url "https://github.com/vouch-opensource/reagent-react-native.git"
-                                       :sha "275d02e21547667f49612f59c32164d0bbcb165b"}
+                                       :sha "54bf52788ab051920ed7641f386177374419e847"}
         reagent {:mvn/version "0.10.0"}}}
 ```
 
