@@ -75,12 +75,58 @@ Create `src/awesome_project/core.cljs` with following contents:
 ```
 
 
-## The build
+## Developing with Krell
 
 Create a `build.edn` file with the following contents:
 
-## Running the REPL
+```clojure
+{:main awesome-project.core
+ :output-to "target/main.js"
+ :output-dir "target"}
+```
 
-### Android
+Run a dev build and launch a REPL:
+
+```
+clj -m krell.main -co build.edn -c -r
+```
+
+Make sure that you write `krell.main` **not** `cljs.main`.
+
+You should see a prompt saying that Krell is searching for suitable device.
+
+## Using the REPL
+
+Build the React Native app for the simulator or device. For iOS there's nothing
+else additional to do. For Android you need to setup port forwarding once the
+simulator has launched:
+
+```
+adb forward tcp:5003 tcp:5003
+```
+
+Once the app is up and running you should see the REPL in the terminal asking
+which device you would like to select. There should only be one option,
+select it.
+
+Once Krell loads your files you should see your UI. Try some typical expressions
+at the REPL!
 
 ## Hot Reloading
+
+Try changing some of the styles on the main component. You should see these
+changes reflected in the simulator. Try making some changes to intentionally
+trigger ClojureScript compiler warnings:
+
+```clojure
+(defn foo []
+  (+ a b)) ;; foo doesn't take a & b as parameters
+```
+
+Or to cause an exception:
+
+```clojure
+(defn foo [] ;; missing closing parens
+```
+
+You should see a warning in the running React application.
