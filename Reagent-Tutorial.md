@@ -113,10 +113,11 @@ For Android:
 npm reactnative run-android
 ```
 
+If the above commands fail, please read over the React Native docs linked to
+at the beginning of this tutorial.
 
-For iOS there's nothing
-else additional to do. For Android you need to setup port forwarding once the
-simulator has launched:
+For iOS there's nothing else additional to do. For Android you need to setup
+port forwarding once the simulator has launched:
 
 ```
 adb forward tcp:5003 tcp:5003
