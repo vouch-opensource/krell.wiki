@@ -26,7 +26,7 @@ Make sure you have the following dependencies installed on your machine:
 In your `AwesomeProject` directory create a `deps.edn` file with the
 following contents:
 
-```
+```clojure
 {:deps {io.vouch/krell {:git/url "https://github.com/vouch-opensource/krell.git"
                         :sha "8ece6c0d608397771b5b499f782b519111c68883"}
         io.vouch/reagent-react-native {:git/url "https://github.com/vouch-opensource/reagent-react-native.git"
@@ -58,7 +58,7 @@ pod install
 For REPL-driven development you must edit your
 `android/app/src/main/AndroidManifest.xml`, add the following permissions:
 
-```
+```xml
 <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
 <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
