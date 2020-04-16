@@ -31,7 +31,8 @@ following contents:
                         :sha "8ece6c0d608397771b5b499f782b519111c68883"}
         io.vouch/reagent-react-native {:git/url "https://github.com/vouch-opensource/reagent-react-native.git"
                                        :sha "54bf52788ab051920ed7641f386177374419e847"}
-        reagent {:mvn/version "0.10.0"}}}
+        reagent {:mvn/version "0.10.0"
+                 :exclusions [cljsjs/react cljsjs/react-dom]}}}
 ```
 
 Install the Node.js dependencies required for the Krell REPL:
