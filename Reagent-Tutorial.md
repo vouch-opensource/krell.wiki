@@ -152,3 +152,14 @@ You should see a warning in the running React application.
 That's it! If you run into a problem or are interested in an enhancment please
 file a GitHub issue. If you'd like to discuss the project in realtime then jump
 on the [#cljs-dev Clojurians Slack channel](http://clojurians.net)
+
+## Production build
+
+Just add `-O advanced` to the usual build command:
+
+```
+clj -m krell.main -v -co build.edn -O advanced -c
+```
+
+And re-run your app. If you see a weird message about `npm_deps.js` you may
+need to restart Metro.
