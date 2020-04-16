@@ -111,7 +111,7 @@ npx react-native run-ios
 For Android:
 
 ```
-npm react-native run-android
+npx react-native run-android
 ```
 
 If the above commands fail, please read over the React Native docs linked to
