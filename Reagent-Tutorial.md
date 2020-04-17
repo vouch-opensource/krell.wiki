@@ -18,6 +18,7 @@ in either iOS or Android you can continue with this tutorial.
 
 Make sure you have the following dependencies installed on your machine: 
 
+* Node.js >= 10.16.0
 * Java >= 8
 * [Clojure CLI Tools](https://clojure.org/guides/getting_started)
 
