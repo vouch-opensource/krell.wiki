@@ -154,7 +154,7 @@ Or to cause an exception:
 
 You should see a warning in the running React application.
 
-That's it! If you run into a problem or are interested in an enhancment please
+That's it! If you run into a problem or are interested in an enhancement please
 file a GitHub issue. If you'd like to discuss the project in realtime then jump
 on the [#cljs-dev Clojurians Slack channel](http://clojurians.net)
 
