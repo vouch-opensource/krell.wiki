@@ -36,6 +36,9 @@ following contents:
                  :exclusions [cljsjs/react cljsjs/react-dom]}}}
 ```
 
+If you have dependency defaults defined in `~/.clojure/deps.edn` make sure
+to add the `-Srepro` flag to your `clj` commands.
+
 Install the Node.js dependencies required for the Krell REPL:
 
 ```
