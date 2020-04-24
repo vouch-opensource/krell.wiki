@@ -101,7 +101,8 @@ clj -m krell.main -co build.edn -c -r
 
 Make sure that you write `krell.main` **not** `cljs.main`.
 
-You should see a prompt saying that Krell is searching for suitable device.
+You should see a prompt saying that Krell is waiting for suitable device
+top connect.
 
 ## Using the REPL
 
@@ -121,18 +122,8 @@ npx react-native run-android
 If the above commands fail, please read over the React Native docs linked to
 at the beginning of this tutorial.
 
-For iOS there's nothing else additional to do. For Android you need to setup
-port forwarding once the simulator has launched:
-
-```
-adb forward tcp:5003 tcp:5003
-```
-
-Once the app is up and running you should see the REPL in the terminal asking
-which device you would like to select. There should only be one option,
-select it.
-
-Once Krell loads your files you should see your UI. Try some typical expressions
+The REPL will connect to the running app and begin loading files. Once that
+completes, you should see your UI. Try some typical expressions
 at the REPL!
 
 ## Hot Reloading
