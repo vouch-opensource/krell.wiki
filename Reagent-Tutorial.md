@@ -110,12 +110,14 @@ Build the React Native app for the simulator or device. There are many ways
 to do this but if you'd like to copy and paste the command for iOS is:
 
 ```
+npx react-native start
 npx react-native run-ios
 ``` 
 
 For Android:
 
 ```
+npx react-native start
 npx react-native run-android
 ```
 
