@@ -85,6 +85,7 @@ Create `src/awesome_project/core.cljs` with following contents:
   (r/as-element [hello]))
 ```
 
+It's important that `-main` more or less looks like the above in order for Reagent to detect changes. You can have whatever expressions in the body of `-main` that you like, but the last form must be an `as-element` call with your entry-point function inside of a Hiccup literal.
 ## Developing with Krell
 
 Create a `build.edn` file with the following contents:
