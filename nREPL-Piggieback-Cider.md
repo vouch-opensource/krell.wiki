@@ -1,0 +1,11 @@
+Krell provides a standard ClojureScript that should be compatible with existing nREPL tooling.
+
+```clojure
+(require '[cider.piggieback] 
+         '[krell.api :as krell]
+         '[krell.repl])
+
+(def config (slurp (io/file "build.edn"))) 
+(krell/build config)
+(apply cider.piggieback/cljs-repl (krell.repl/repl-env) (mapcat identity config))
+```
