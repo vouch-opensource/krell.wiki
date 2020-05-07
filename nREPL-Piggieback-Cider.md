@@ -1,4 +1,4 @@
-Krell provides a standard ClojureScript that should be compatible with existing nREPL tooling.
+Krell provides a standard ClojureScript REPL that should be compatible with existing nREPL tooling.
 
 ```clojure
 (require '[cider.piggieback] 
