@@ -1,7 +1,8 @@
 Krell provides a standard ClojureScript REPL that should be compatible with existing nREPL tooling.
 
 ```clojure
-(require '[cider.piggieback] 
+(require '[clojure.java.io :as io] 
+         '[cider.piggieback] 
          '[krell.api :as krell]
          '[krell.repl])
 
