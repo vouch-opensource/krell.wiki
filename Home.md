@@ -1,2 +1,2 @@
 * [[Reagent Tutorial]]
-* [[nREPL/Piggieback/Cider]]
+* [[Tooling Integration - Emacs, Cursive, etc.]]
