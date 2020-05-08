@@ -1,3 +1,7 @@
+## Cursive
+
+Create a REPL. Use the `clojure.main` option. Supply the Krell parameters in the `Parameters:` field.
+
 ## nREPL (Emacs, etc.)
 
 Krell provides a standard ClojureScript REPL that should be compatible with existing nREPL tooling.
