@@ -20,7 +20,7 @@ Krell provides a standard ClojureScript REPL that should be compatible with exis
 
 ## Calva
 
-## Calva (VS Code)
+### Calva (VS Code)
 
 With [Calva](https://github.com/BetterThanTomorrow/calva) you can add this *REPL Connect Sequence* to the workspace `settings.json`:
 
