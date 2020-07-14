@@ -59,13 +59,11 @@ pod install
 
 ### Android
 
-For REPL-driven development you must edit your
-`android/app/src/main/AndroidManifest.xml`, add the following permissions:
+On Android you should modify your AsyncStorage settings in `android/gradle.properties`. 
+This is only necessary for REPL driven development:
 
-```xml
-<uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
-<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
-<uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+```
+AsyncStorage_db_size_in_MB=256
 ```
 
 ## Write some ClojureScript
