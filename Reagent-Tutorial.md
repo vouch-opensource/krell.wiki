@@ -42,7 +42,7 @@ to add the `-Srepro` flag to your `clj` commands.
 Install the Node.js dependencies required for the Krell REPL:
 
 ```
-clj -m cljs.main --install-deps
+clj -M cljs.main --install-deps
 ``` 
 
 This will take a while.
@@ -97,7 +97,7 @@ Create a `build.edn` file with the following contents:
 Run a dev build and launch a REPL:
 
 ```
-clj -m krell.main -co build.edn -c -r
+clj -M krell.main -co build.edn -c -r
 ```
 
 Make sure that you write `krell.main` **not** `cljs.main`.
@@ -157,7 +157,7 @@ on the [#cljsrn Clojurians Slack channel](http://clojurians.net)
 Just add `-O advanced` to the usual build command:
 
 ```
-clj -m krell.main -v -co build.edn -O advanced -c
+clj -M krell.main -v -co build.edn -O advanced -c
 ```
 
 And re-run your app. If you see a weird message about `npm_deps.js` you may
