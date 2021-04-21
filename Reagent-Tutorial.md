@@ -57,15 +57,6 @@ cd ios
 pod install
 ```
 
-### Android
-
-On Android you should modify your AsyncStorage settings in `android/gradle.properties`. 
-This is only necessary for REPL driven development:
-
-```
-AsyncStorage_db_size_in_MB=256
-```
-
 ## Write some ClojureScript
 
 Create `src/awesome_project/core.cljs` with following contents:
