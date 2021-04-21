@@ -32,8 +32,8 @@ following contents:
                         :sha "35786a94f4dd4bce4cf80542501e4d105184452a"}
         io.vouch/reagent-react-native {:git/url "https://github.com/vouch-opensource/reagent-react-native.git"
                                        :sha "54bf52788ab051920ed7641f386177374419e847"}
-        reagent {:mvn/version "0.10.0"
-                 :exclusions [cljsjs/react cljsjs/react-dom]}}}
+        reagent/reagent {:mvn/version "0.10.0"
+                         :exclusions [cljsjs/react cljsjs/react-dom]}}}
 ```
 
 If you have dependency defaults defined in `~/.clojure/deps.edn` make sure
