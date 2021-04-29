@@ -31,7 +31,7 @@ following contents:
 {:deps {io.vouch/krell {:git/url "https://github.com/vouch-opensource/krell.git"
                         :sha "2f95518a7fd77265f32b6b84b5bc09ec54a402fd"}
         io.vouch/reagent-react-native {:git/url "https://github.com/vouch-opensource/reagent-react-native.git"
-                                       :sha "c487f7c3a8ce1b3d74757d5a0af2a776f7704d94"}
+                                       :sha "0d25830bd0bf02baf272b9c60d3edefc6766ef24"}
         reagent/reagent {:mvn/version "0.10.0"
                          :exclusions [cljsjs/react cljsjs/react-dom]}}}
 ```
