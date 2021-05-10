@@ -45,7 +45,12 @@ Install the Node.js dependencies required for the Krell REPL:
 clj -M -m cljs.main --install-deps
 ``` 
 
-This will take a while.
+This will take a while. If it fails due to JS resolution problems (likely on NPM 7) then delete `node_modules` and try `yarn`:
+
+```
+yarn install
+clj -M -m cljs.main -co "{:deps-cmd \"yarn\"}" --install-deps
+```
 
 ### iOS
 
