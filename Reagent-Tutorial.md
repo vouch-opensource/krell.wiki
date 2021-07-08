@@ -29,7 +29,7 @@ following contents:
 
 ```clojure
 {:deps {io.vouch/krell {:git/url "https://github.com/vouch-opensource/krell.git"
-                        :sha "a6bf860df2385384b36dea68bcf2e3163a14bfa8"}
+                        :sha "08f2bfea96aa48feb8511851e37f5948453986e5"}
         io.vouch/reagent-react-native {:git/url "https://github.com/vouch-opensource/reagent-react-native.git"
                                        :sha "08f2bfea96aa48feb8511851e37f5948453986e5"}
         reagent/reagent {:mvn/version "0.10.0"
